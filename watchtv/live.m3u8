@@ -267,6 +267,8 @@ http://222.71.55.147:85/tsfile/live/0115_1.m3u8?key=txiptv&playlive=0&authid=0
 https://srs.iyb983.cn:443/video/CYS/index.m3u8
 #EXTINF:-1 group-title="HS卫视频道",大湾区卫视
 http://120.237.39.10:9901/tsfile/live/1012_1.m3u8?key=txiptv&playlive=1&down=1
+#EXTINF:-1 group-title="HSali云",上海卫视4k
+https://bp-resource-dfl.bestv.cn/148/3/video.m3u8
 #EXTINF:-1 group-title="HSali云",江苏卫视4K
 webview://https://live.jstv.com/?channelId=676
 #EXTINF:-1 group-title="HSali云",苏州卫视4K
