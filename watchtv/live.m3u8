@@ -189,6 +189,8 @@ http://221.7.49.226:50085/tsfile/live/0139_1.m3u8?key=txiptv&playlive=1&authid=0
 http://116.128.243.121:85/tsfile/live/141/1034.m3u8?key=txiptv
 #EXTINF:-1 group-title="HS卫视频道",广西卫视
 http://110.72.71.138:808/hls/204/index.m3u8
+#EXTINF:-1 group-title="HS卫视频道",广西卫视
+http://110.72.85.231:808/hls/334/index.m3u8
 #EXTINF:-1 group-title="HS卫视频道",湖北卫视
 http://112.123.243.37:50085/tsfile/live/1001_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 group-title="HS卫视频道",湖北卫视
