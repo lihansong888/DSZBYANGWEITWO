@@ -5,6 +5,8 @@ http://112.123.243.37:50085/tsfile/live/0001_1.m3u8?key=txiptv&playlive=0&authid
 http://139.227.221.198:85/tsfile/live/0001_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 group-title="HS央视频道",CCTV1 综合
 http://110.72.85.231:808/hls/54/index.m3u8
+#EXTINF:-1 group-title="HS央视频道",CCTV2 财经
+http://116.128.243.121:85/tsfile/live/9/1001.m3u8?key=txiptv
 #EXTINF:-1 group-title="HS央视频道",CCTV3 综艺
 http://139.227.221.198:85/tsfile/live/0003_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 group-title="HS央视频道",CCTV3 综艺
@@ -55,10 +57,14 @@ http://112.123.243.37:50085/tsfile/live/0011_1.m3u8?key=txiptv&playlive=0&authid
 http://120.237.39.10:9901/tsfile/live/1025_1.m3u8?key=txiptv&playlive=1&down=1
 #EXTINF:-1 group-title="HS央视频道",CCTV10 科教
 http://183.94.146.79:9901/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="HS央视频道",CCTV11 戏曲
+http://116.128.243.121:85/tsfile/live/45/1010.m3u8?key=txiptv
 #EXTINF:-1 group-title="HS央视频道",CCTV12 社会与法
 http://139.227.221.198:85/tsfile/live/0012_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 group-title="HS央视频道",CCTV12 社会与法
 http://183.94.146.79:9901/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="HS央视频道",CCTV12 社会与法
+http://116.128.243.121:85/tsfile/live/49/1011.m3u8?key=txiptv
 #EXTINF:-1 group-title="HS央视频道",CCTV13 新闻
 http://139.227.221.198:85/tsfile/live/0013_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 group-title="HS央视频道",CCTV13 新闻
@@ -75,6 +81,8 @@ http://183.94.146.79:9901/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0
 http://112.123.243.37:50085/tsfile/live/0016_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 group-title="HS央视频道",CCTV15 音乐
 http://120.237.39.10:9901/tsfile/live/1030_1.m3u8?key=txiptv&playlive=1&down=1
+#EXTINF:-1 group-title="HS央视频道",CCTV15 音乐
+http://116.128.243.121:85/tsfile/live/61/1014.m3u8?key=txiptv
 #EXTINF:-1 group-title="HS央视频道",CCTV16 奥林匹克
 http://221.7.49.226:50085/tsfile/live/0016_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="HS央视频道",CCTV17 农业农村
