@@ -23,6 +23,8 @@ http://116.128.243.121:85/tsfile/live/17/1003.m3u8?key=txiptv
 http://153.0.171.163:9901/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="HS央视频道",CCTV5 体育
 http://183.94.146.79:9901/tsfile/live/0005_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="HS央视频道",CCTV5 体育
+http://110.72.68.27:808/hls/38/index.m3u8
 #EXTINF:-1 group-title="HS央视频道",CCTV5+ 体育赛事
 http://110.72.103.104:808/hls/14/index.m3u8
 #EXTINF:-1 group-title="HS央视频道",CCTV5+ 体育赛事
@@ -196,6 +198,8 @@ http://120.237.39.10:9901/tsfile/live/1055_1.m3u8?key=txiptv&playlive=1&down=1
 #EXTINF:-1 group-title="HS卫视频道",河南卫视
 http://116.128.243.121:85/tsfile/live/141/1034.m3u8?key=txiptv
 #EXTINF:-1 group-title="HS卫视频道",广西卫视
+http://110.72.85.231:808/hls/204/index.m3u8
+#EXTINF:-1 group-title="HS卫视频道",广西卫视
 http://110.72.103.104:808/hls/204/index.m3u8
 #EXTINF:-1 group-title="HS卫视频道",广西卫视
 http://110.72.103.104:808/hls/9/index.m3u8
@@ -243,6 +247,8 @@ http://198.204.228.26/live/ynwshd.m3u8
 http://116.128.243.121:85/tsfile/live/145/1035.m3u8?key=txiptv
 #EXTINF:-1 group-title="HS卫视频道",海南卫视
 http://110.72.74.147:808/hls/1/index.m3u8
+#EXTINF:-1 group-title="HS卫视频道",海南卫视
+http://110.72.68.27:808/hls/1/index.m3u8
 #EXTINF:-1 group-title="HS卫视频道",江西卫视
 http://221.7.49.226:50085/tsfile/live/0138_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="HS卫视频道",江西卫视
@@ -279,8 +285,6 @@ http://ak.cj022.com:10080/udp/225.1.1.57:5002
 https://srs.iyb983.cn:443/video/CYS/index.m3u8
 #EXTINF:-1 group-title="HS卫视频道",大湾区卫视
 http://198.204.228.26/live/nfws.m3u8
-#EXTINF:-1 group-title="HSali云",上海卫视4k
-https://bp-resource-dfl.bestv.cn/148/3/video.m3u8
 #EXTINF:-1 group-title="HSali云",江苏卫视4K
 webview://https://live.jstv.com/?channelId=676
 #EXTINF:-1 group-title="HSali云",苏州卫视4K
