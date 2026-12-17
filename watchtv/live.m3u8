@@ -20,8 +20,6 @@ http://153.0.171.163:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="HS央视频道",CCTV4 中文国际
 http://139.227.221.198:85/tsfile/live/0004_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 group-title="HS央视频道",CCTV4 中文国际
-http://112.123.243.37:50085/tsfile/live/0004_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1 group-title="HS央视频道",CCTV4 中文国际
 http://120.237.39.10:9901/tsfile/live/1018_1.m3u8?key=txiptv&playlive=1&down=1
 #EXTINF:-1 group-title="HS央视频道",CCTV5 体育
 http://139.227.221.198:85/tsfile/live/0005_1.m3u8?key=txiptv&playlive=0&authid=0
@@ -37,8 +35,6 @@ http://139.227.221.198:85/tsfile/live/0006_1.m3u8?key=txiptv&playlive=0&authid=0
 http://153.0.171.163:9901/tsfile/live/1005_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="HS央视频道",CCTV6 电影
 http://120.237.39.10:9901/tsfile/live/1021_1.m3u8?key=txiptv&playlive=1&down=1
-#EXTINF:-1 group-title="HS央视频道",CCTV7 国防军事
-http://112.123.243.37:50085/tsfile/live/0008_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 group-title="HS央视频道",CCTV7 国防军事
 http://139.227.221.198:85/tsfile/live/0007_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 group-title="HS央视频道",CCTV7 国防军事
@@ -152,8 +148,6 @@ http://120.237.39.10:9901/tsfile/live/1047_1.m3u8?key=txiptv&playlive=1&down=1
 #EXTINF:-1 group-title="HS卫视频道",东方卫视
 http://116.128.243.121:85/tsfile/live/93/1022.m3u8?key=txiptv
 #EXTINF:-1 group-title="HS卫视频道",广东卫视
-http://112.123.243.37:50085/tsfile/live/0135_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1 group-title="HS卫视频道",广东卫视
 http://116.128.243.121:85/tsfile/live/89/1021.m3u8?key=txiptv
 #EXTINF:-1 group-title="HS卫视频道",广东卫视
 http://120.237.39.10:9901/tsfile/live/1035_1.m3u8?key=txiptv&playlive=1&down=1
@@ -218,13 +212,9 @@ http://116.128.243.121:85/tsfile/live/121/1029.m3u8?key=txiptv
 #EXTINF:-1 group-title="HS卫视频道",重庆卫视
 http://198.204.228.26/live/cqwshd.m3u8
 #EXTINF:-1 group-title="HS卫视频道",天津卫视
-http://112.123.243.37:50085/tsfile/live/0128_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1 group-title="HS卫视频道",天津卫视
 http://116.128.243.121:85/tsfile/live/117/1028.m3u8?key=txiptv
 #EXTINF:-1 group-title="HS卫视频道",东南卫视
 http://198.204.228.26/live/dnwshd.m3u8
-#EXTINF:-1 group-title="HS卫视频道",贵州卫视
-http://112.123.243.37:50085/tsfile/live/0130_2.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 group-title="HS卫视频道",贵州卫视
 http://198.204.228.26/live/gzwshd.m3u8
 #EXTINF:-1 group-title="HS卫视频道",云南卫视
@@ -275,6 +265,8 @@ https://srs.iyb983.cn:443/video/CYS/index.m3u8
 http://120.237.39.10:9901/tsfile/live/1012_1.m3u8?key=txiptv&playlive=1&down=1
 #EXTINF:-1 group-title="HS卫视频道",大湾区卫视
 http://198.204.228.26/live/nfws.m3u8
+#EXTINF:-1 group-title="HSali云",上海卫视4k
+https://bp-resource-dfl.bestv.cn/148/3/video.m3u8
 #EXTINF:-1 group-title="HSali云",江苏卫视4K
 webview://https://live.jstv.com/?channelId=676
 #EXTINF:-1 group-title="HSali云",苏州卫视4K
