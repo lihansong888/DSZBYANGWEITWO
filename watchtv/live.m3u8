@@ -30,8 +30,6 @@ http://120.237.39.10:9901/tsfile/live/1019_1.m3u8?key=txiptv&playlive=1&down=1
 #EXTINF:-1 group-title="HS央视频道",CCTV5+ 体育赛事
 http://116.128.243.121:85/tsfile/live/65/1015.m3u8?key=txiptv
 #EXTINF:-1 group-title="HS央视频道",CCTV6 电影
-http://112.123.243.37:50085/tsfile/live/0007_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1 group-title="HS央视频道",CCTV6 电影
 http://120.237.39.10:9901/tsfile/live/1021_1.m3u8?key=txiptv&playlive=1&down=1
 #EXTINF:-1 group-title="HS央视频道",CCTV6 电影
 http://139.227.221.198:85/tsfile/live/0006_1.m3u8?key=txiptv&playlive=0&authid=0
@@ -41,8 +39,6 @@ http://139.227.221.198:85/tsfile/live/0007_1.m3u8?key=txiptv&playlive=0&authid=0
 http://221.7.49.226:50085/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="HS央视频道",CCTV7 国防军事
 http://116.128.243.121:85/tsfile/live/29/1006.m3u8?key=txiptv
-#EXTINF:-1 group-title="HS央视频道",CCTV8 电视剧
-http://112.123.243.37:50085/tsfile/live/0009_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 group-title="HS央视频道",CCTV8 电视剧
 http://183.94.146.79:9901/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="HS央视频道",CCTV8 电视剧
@@ -57,8 +53,6 @@ http://139.227.221.198:85/tsfile/live/0010_1.m3u8?key=txiptv&playlive=0&authid=0
 http://120.237.39.10:9901/tsfile/live/1025_1.m3u8?key=txiptv&playlive=1&down=1
 #EXTINF:-1 group-title="HS央视频道",CCTV10 科教
 http://221.7.49.226:50085/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 group-title="HS央视频道",CCTV11 戏曲
-http://112.123.243.37:50085/tsfile/live/0012_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 group-title="HS央视频道",CCTV11 戏曲
 http://139.227.221.198:85/tsfile/live/0011_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 group-title="HS央视频道",CCTV11 戏曲
@@ -81,8 +75,6 @@ http://139.227.221.198:85/tsfile/live/0014_1.m3u8?key=txiptv&playlive=0&authid=0
 http://221.7.49.226:50085/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 group-title="HS央视频道",CCTV14 少儿
 http://116.128.243.121:85/tsfile/live/57/1013.m3u8?key=txiptv
-#EXTINF:-1 group-title="HS央视频道",CCTV15 音乐
-http://112.123.243.37:50085/tsfile/live/0016_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 group-title="HS央视频道",CCTV15 音乐
 http://116.128.243.121:85/tsfile/live/61/1014.m3u8?key=txiptv
 #EXTINF:-1 group-title="HS央视频道",CCTV16 奥林匹克
@@ -162,11 +154,7 @@ http://116.128.243.121:85/tsfile/live/93/1022.m3u8?key=txiptv
 #EXTINF:-1 group-title="HS卫视频道",广东卫视
 http://120.237.39.10:9901/tsfile/live/1009_1.m3u8?key=txiptv&playlive=1&down=1
 #EXTINF:-1 group-title="HS卫视频道",广东卫视
-http://112.123.243.37:50085/tsfile/live/0135_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1 group-title="HS卫视频道",广东卫视
 http://120.237.39.10:9901/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&down=1
-#EXTINF:-1 group-title="HS卫视频道",深圳卫视
-http://112.123.243.37:50085/tsfile/live/1000_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 group-title="HS卫视频道",深圳卫视
 http://139.227.221.198:85/tsfile/live/0126_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 group-title="HS卫视频道",深圳卫视
