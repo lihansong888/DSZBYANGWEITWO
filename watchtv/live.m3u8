@@ -298,6 +298,4 @@ http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jb
 #EXTINF:-1 group-title="HSali云",广东卫视4K
 webview://https://www.gdtv.cn/tvChannelDetail/16
 #EXTINF:-1 group-title="HSali云",深圳卫视4K
-http://livepull-tcyzb.sztv.com.cn/4KBack.m3u8
-#EXTINF:-1 group-title="HSali云",深圳卫视4K
 webview://https://www.sztv.com.cn/dianshi.shtml?id=24725
