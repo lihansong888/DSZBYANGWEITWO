@@ -217,21 +217,67 @@ http://116.128.243.121:85/tsfile/live/105/1025.m3u8?key=txiptv
 https://srs.iyb983.cn:443/video/CYS/index.m3u8
 #EXTINF:-1 group-title="HS卫视频道",大湾区卫视
 http://198.204.228.26/live/nfws.m3u8
-#EXTINF:-1 group-title="HSali云",上海卫视4k
-https://bp-resource-dfl.bestv.cn/148/3/video.m3u8
-#EXTINF:-1 group-title="HSali云",江苏卫视4K
-webview://https://live.jstv.com/?channelId=676
-#EXTINF:-1 group-title="HSali云",苏州卫视4K
-https://live-auth.51kandianshi.com/szgd/csztv4k_4k.m3u8
-#EXTINF:-1 group-title="HSali云",苏州卫视4K
-http://tylive.kan0512.com/norecord/csztv4k_4k.m3u8
-#EXTINF:-1 group-title="HSali云",浙江卫视4K
-http://ali-xwl.cztv.com/live/channel4k2160p.m3u8
-#EXTINF:-1 group-title="HSali云",湖南卫视4k
-http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
-#EXTINF:-1 group-title="HSali云",广东卫视4K
-webview://https://www.gdtv.cn/tvChannelDetail/16
-#EXTINF:-1 group-title="HSali云",深圳卫视4K
-http://livepull-tcyzb.sztv.com.cn/4KBack.m3u8
-#EXTINF:-1 group-title="HSali云",深圳卫视4K
-webview://https://www.sztv.com.cn/dianshi.shtml?id=24725
+#EXTINF:-1 group-title="HSali云",CCTV1综合
+http://45.192.97.170:8880/play/350207.m3u8
+#EXTINF:-1 group-title="HSali云",CCTV2财经
+http://45.192.97.170:8880/play/350208.m3u8
+#EXTINF:-1 group-title="HSali云",CCTV3综艺
+http://45.192.97.170:8880/play/350209.m3u8
+#EXTINF:-1 group-title="HSali云",CCTV4中文国际
+http://45.192.97.170:8880/play/350210.m3u8
+#EXTINF:-1 group-title="HSali云",CCTV4欧洲
+http://45.192.97.170:8880/play/350211.m3u8
+#EXTINF:-1 group-title="HSali云",CCTV4美洲
+http://45.192.97.170:8880/play/350212.m3u8
+#EXTINF:-1 group-title="HSali云",CCTV5体育
+http://45.192.97.170:8880/play/350213.m3u8
+#EXTINF:-1 group-title="HSali云",CCTV5+体育赛事
+http://45.192.97.170:8880/play/350214.m3u8
+#EXTINF:-1 group-title="HSali云",CCTV6电影
+http://45.192.97.170:8880/play/350215.m3u8
+#EXTINF:-1 group-title="HSali云",CCTV7国防军事
+http://45.192.97.170:8880/play/350216.m3u8
+#EXTINF:-1 group-title="HSali云",CCTV8电视剧
+http://45.192.97.170:8880/play/350217.m3u8
+#EXTINF:-1 group-title="HSali云",CCTV9纪录
+http://45.192.97.170:8880/play/350218.m3u8
+#EXTINF:-1 group-title="HSali云",CCTV10科教
+http://45.192.97.170:8880/play/350219.m3u8
+#EXTINF:-1 group-title="HSali云",CCTV11戏曲
+http://45.192.97.170:8880/play/350220.m3u8
+#EXTINF:-1 group-title="HSali云",CCTV12社会与法
+http://45.192.97.170:8880/play/350221.m3u8
+#EXTINF:-1 group-title="HSali云",CCTV13新闻
+http://45.192.97.170:8880/play/350222.m3u8
+#EXTINF:-1 group-title="HSali云",CCTV14少儿
+http://45.192.97.170:8880/play/350223.m3u8
+#EXTINF:-1 group-title="HSali云",CCTV15音乐
+http://45.192.97.170:8880/play/350224.m3u8
+#EXTINF:-1 group-title="HSali云",CCTV17农业农村
+http://45.192.97.170:8880/play/350225.m3u8
+#EXTINF:-1 group-title="HSali云",东方卫视
+http://45.192.97.170:8880/play/350226.m3u8
+#EXTINF:-1 group-title="HSali云",江苏卫视
+http://45.192.97.170:8880/play/350227.m3u8
+#EXTINF:-1 group-title="HSali云",广东卫视
+http://45.192.97.170:8880/play/350228.m3u8
+#EXTINF:-1 group-title="HSali云",北京卫视
+http://45.192.97.170:8880/play/350229.m3u8
+#EXTINF:-1 group-title="HSali云",辽宁卫视
+http://45.192.97.170:8880/play/350230.m3u8
+#EXTINF:-1 group-title="HSali云",河北卫视
+http://45.192.97.170:8880/play/350231.m3u8
+#EXTINF:-1 group-title="HSali云",江西卫视
+http://45.192.97.170:8880/play/350232.m3u8
+#EXTINF:-1 group-title="HSali云",陕西卫视
+http://45.192.97.170:8880/play/350233.m3u8
+#EXTINF:-1 group-title="HSali云",湖北卫视
+http://45.192.97.170:8880/play/350234.m3u8
+#EXTINF:-1 group-title="HSali云",海峡卫视
+http://45.192.97.170:8880/play/350235.m3u8
+#EXTINF:-1 group-title="HSali云",农林卫视
+http://45.192.97.170:8880/play/350236.m3u8
+#EXTINF:-1 group-title="HSali云",兵团卫视
+http://45.192.97.170:8880/play/350237.m3u8
+#EXTINF:-1 group-title="HSali云",黑龙江卫视
+http://45.192.97.170:8880/play/350238.m3u8
